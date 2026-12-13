@@ -6,6 +6,7 @@
     { config, ... }:
     {
       imports = [ inputs.artomatic.homeManagerModules.default ];
+      sops.secrets.artomatic-pagerduty-key = { };
       services.artomatic = {
         enable = true;
         mode = "live";
@@ -16,6 +17,7 @@
         slackBotTokenFile = config.sops.secrets.artomatic-slack-bot-token.path;
         slackAppTokenFile = config.sops.secrets.artomatic-slack-app-token.path;
         apifyOrgTokenFile = "${config.home.homeDirectory}/.config/artomatic/org-token";
+        pagerdutyKeyFile = config.sops.secrets.artomatic-pagerduty-key.path;
         zenhubTokenFile = "${config.home.homeDirectory}/.config/artomatic/zenhub-token";
         gitSigningKey = "${config.home.homeDirectory}/.ssh/id_ed25519_signing";
         slack.dmChannel = "U0B434JALCQ";

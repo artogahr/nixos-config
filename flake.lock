@@ -29,11 +29,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796732412,
-        "narHash": "sha256-Fdbs47Vo4pYvhZBWVX6Kfdd5Hfk7FOWNaTOVsHQGYLI=",
+        "lastModified": 1796740441,
+        "narHash": "sha256-zNSVCG61TmCBcIfh5jbODBGYafTsxetrEfILCURiRnc=",
         "ref": "refs/heads/main",
-        "rev": "36de5db9d49bdf18fa2553be884efe51565846e8",
-        "revCount": 121,
+        "rev": "5eb1d53324388c3c51cb44c01ad3efa44a0df154",
+        "revCount": 123,
         "type": "git",
         "url": "ssh://git@github.com/apify/artomatic.git"
       },
@@ -177,11 +177,11 @@
     "nix-secrets": {
       "flake": false,
       "locked": {
-        "lastModified": 1795094515,
-        "narHash": "sha256-W7/j7oEHBP1/8bVmmRyzOcijWAXwsOBIl90b9Bkxt9o=",
+        "lastModified": 1797166849,
+        "narHash": "sha256-olEVvFa/9p+U9y/gTiNkh19fH7Xze3KTTv4HSIb5Z1c=",
         "ref": "refs/heads/main",
-        "rev": "53f4f6e40381dd47031300cf1a4ba761bfdc19be",
-        "revCount": 15,
+        "rev": "c2337a57be938da8460093a86a2d4b08695ef5f3",
+        "revCount": 16,
         "type": "git",
         "url": "ssh://git@github.com/artogahr/nix-secrets.git"
       },
