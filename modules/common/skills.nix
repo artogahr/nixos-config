@@ -20,6 +20,8 @@ let
 
   skillSources = {
     herdr = fromPackage pkgs.herdr "herdr" "herdr";
+    # Copied from herdrdev/herdr-core skills/herdr-core: herdr-core is not in nixpkgs.
+    herdr-core = ./skills/herdr-core;
     owed = ./skills/owed;
     ai-review = ./ai-check/ai-review;
   };

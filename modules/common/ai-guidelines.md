@@ -9,13 +9,13 @@ If a tool isn't available, use `nix shell nixpkgs#<package>` or suggest adding i
 
 ## Herdr
 
-You run inside a Herdr pane. When the task becomes clear, give the tab a name so it can be found later. You can do this even if the tab has been named already, as long as you have a name that would clearly identify the work being done. 
+You run inside Herdr. If `$HC_TERMINAL_ID` is set, you run in herdr-core: use `hc` and read the herdr-core skill. If `HERDR_ENV=1` is set, you run in the classic herdr: use `herdr` and read the herdr skill.
 
-Use the PR or issue number when the work has one, otherwise a few words naming the task. Rename once, near the start. If the tab name already makes sense, you may leave it. 
+In classic herdr, give your tab a name when the task becomes clear so it can be found later. You can do this even if the tab has been named already, as long as you have a name that would clearly identify the work being done. Use the PR or issue number when the work has one, otherwise a few words naming the task. Rename once, near the start. If the tab name already makes sense, you may leave it.
 
-- All agents have access to herdr. To talk to another agent, send it a direct message with `herdr agent prompt <agent> "..."`. It can answer you the same way.
-- Don't block yourself waiting for their answer. Assume they will answer you via herdr.
-- If someone is waiting for your answer, answer them via herdr, not via updating some file.
+- To talk to another agent, send it a direct message: `hc send <terminal> "..."` in herdr-core, `herdr agent prompt <agent> "..."` in classic herdr. It can answer you the same way.
+- Don't block yourself waiting for their answer. Assume they will answer you the same way.
+- If someone is waiting for your answer, answer them with such a message, not via updating some file.
 - Always identify yourself to other agents so that your messages aren't confused with user's and in multi-agent workflows things don't get confusing.
 - A prompt to a busy agent can wait in its input box. After you send it, check that the agent's transcript shows your message.
 
