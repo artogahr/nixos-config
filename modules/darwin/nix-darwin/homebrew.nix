@@ -12,6 +12,7 @@
     taps = [
       "darrylmorley/whatcable"
       "lzt1008/powerflow"
+      "rgdevment/tap"
     ];
     casks = [
       "monitorcontrol"
@@ -36,6 +37,7 @@
       "vlc"
       "tailscale-app"
       "powerflow"
+      "tabear"
     ];
     masApps = {
       WireGuard = 1451685025;

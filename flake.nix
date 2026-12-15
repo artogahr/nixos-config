@@ -109,6 +109,7 @@
               trust.taps = [
                 "darrylmorley/whatcable"
                 "lzt1008/powerflow"
+                "rgdevment/tap"
               ];
             };
             home-manager = {
