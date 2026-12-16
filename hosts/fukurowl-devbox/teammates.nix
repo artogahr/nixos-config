@@ -5,7 +5,7 @@ let
   teammates = {
     gytis = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIO7mTyrrbc73Ur8apY3Idf5p6WqprJkurreA8oBCGpPf gytis";
     yuliya = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIFrAtNIP6uppAOcMrg3V/aJ9t+3eG5+7TNkJ5gQi6/iz yuliya";
-    alexey = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl alexey";
+    alexey = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICvuu06nXsOlUH9ku4EavxKqKLeFCUDHtLofg8beHWgy alexey";
   };
   attach = "${lib.getExe config.home-manager.users.arto.programs.herdr.package} session attach artomatic";
 in
