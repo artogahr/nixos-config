@@ -45,11 +45,11 @@
     "brew-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1797103649,
-        "narHash": "sha256-Aqz3hbRLRrzdYECr8iySYS3CloGJ5/PTd3pP4qm4Ock=",
+        "lastModified": 1797419407,
+        "narHash": "sha256-C61fyjNB6HjGlrrf8yZH4bCsby6zkp6Jr8YcUEIHle0=",
         "owner": "Homebrew",
         "repo": "brew",
-        "rev": "9e3fd9862107e439bf3ea5d6e41f461fb2aa81c4",
+        "rev": "a0b46ec6001664e32f03e08f0415ed3794c4f3d5",
         "type": "github"
       },
       "original": {
@@ -81,11 +81,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1797152718,
-        "narHash": "sha256-6S1F9zHPMPfPtWFCM9rgEyiwxhaRURrh58wyhUKvMdk=",
+        "lastModified": 1797234034,
+        "narHash": "sha256-28477rZp3FZKeL5965+zvUgHpHO8/VOQc893WOPLeqM=",
         "owner": "AltanS",
         "repo": "collie",
-        "rev": "f3e21cddb237a689bf46c8da69569ddd7aef5b86",
+        "rev": "7fb7d7429545c5743f6ba27bbe5a1f9e8dded125",
         "type": "github"
       },
       "original": {
@@ -101,11 +101,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796912355,
-        "narHash": "sha256-wqU68YYaaIq4x24qBe3IrlnOwxrB5DPYrHY2gbDIcWs=",
+        "lastModified": 1797255597,
+        "narHash": "sha256-JmALrym7jFLg1smW4prFfy1QQRjbe61HKHvqlVOuNlk=",
         "owner": "nix-community",
         "repo": "disko",
-        "rev": "e1bafa5eb173b5449fd61e5cb39ec175418fb15e",
+        "rev": "6a4d8dfe4ae5803b9a16c7312cd37376afe2cdcb",
         "type": "github"
       },
       "original": {
@@ -121,11 +121,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797138132,
-        "narHash": "sha256-Pxvay1c8AFqkWxksNkV3MF1vt8HlNSbP+hqBeVnub4U=",
+        "lastModified": 1797414674,
+        "narHash": "sha256-thQ5ByiHf5zinfMJowaRq2KdJ9BIi/bqYUQ6l2/ZwkY=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "e07373d2912055ee814b53067971ab098ac153d6",
+        "rev": "e101d9a9c6366e12006d2e540d8491b6396fe568",
         "type": "github"
       },
       "original": {
@@ -141,11 +141,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797128794,
-        "narHash": "sha256-amLPYDVKrfowdE02xQ+YUFSn2QRn4NUXAwZWQIaOyL4=",
+        "lastModified": 1797294600,
+        "narHash": "sha256-7KdsVYT/7OLM3q+UHeRBkc1SDps+5JZVy4s41kUjAI4=",
         "owner": "nix-darwin",
         "repo": "nix-darwin",
-        "rev": "0f13334274c6c670d300fbe7d1fef7d806e43465",
+        "rev": "ae70586711ad0be3f5a17b542809c9bc190f207a",
         "type": "github"
       },
       "original": {
@@ -177,11 +177,11 @@
     "nix-secrets": {
       "flake": false,
       "locked": {
-        "lastModified": 1797166849,
-        "narHash": "sha256-olEVvFa/9p+U9y/gTiNkh19fH7Xze3KTTv4HSIb5Z1c=",
+        "lastModified": 1797420422,
+        "narHash": "sha256-/AqqXJ5rGVbhKeF7iMGlHntAlBhtMtXgF0rdq771/n8=",
         "ref": "refs/heads/main",
-        "rev": "c2337a57be938da8460093a86a2d4b08695ef5f3",
-        "revCount": 16,
+        "rev": "a949001e9d59a07c60d8ac3d888cfffe7269284f",
+        "revCount": 17,
         "type": "git",
         "url": "ssh://git@github.com/artogahr/nix-secrets.git"
       },
@@ -221,11 +221,11 @@
     },
     "nixpkgs_3": {
       "locked": {
-        "lastModified": 1796840808,
-        "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
+        "lastModified": 1797333387,
+        "narHash": "sha256-9v7b6pvlx1WyNgmmyRbquy/NZUev21epOQBK3x6jFUM=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+        "rev": "0e38b80e89954d74990f056730ca713b6d95cdd6",
         "type": "github"
       },
       "original": {
@@ -245,11 +245,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1785762349,
-        "narHash": "sha256-jZhZkzAwc7f3exzcTDJWP2WCAchCv0iNC3UF/QsahdQ=",
+        "lastModified": 1797184887,
+        "narHash": "sha256-Z0iM55+w5aV4in4HWxaW59f2GmDpcpD6imwwUJmgbzg=",
         "owner": "nix-community",
         "repo": "plasma-manager",
-        "rev": "a19a2a029fa180911bd89c554dca1616e10f4c1d",
+        "rev": "d6a5bbf2124e734318b295fc6ed482611bf210dc",
         "type": "github"
       },
       "original": {
